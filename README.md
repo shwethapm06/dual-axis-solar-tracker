@@ -1,2 +1,2 @@
 # dual-axis-solar-tracker
-A Dual Axis Solar Tracker automatically adjusts a solar panel in both horizontal and vertical directions to follow the sun. Using LDR sensors, a microcontroller, and servo motors, it maximizes sunlight exposure and increases energy efficiency by 30–40% compared to fixed panels.
+Advanced Dual Axis Solar Tracker using ESP32 and a 6-LDR array positioned at 60° intervals for high-resolution, 360° light detection. The controller processes differential readings to precisely adjust azimuth and altitude via servo motors, maintaining perpendicular solar alignment and improving PV energy yield by up to 40% over fixed panels
